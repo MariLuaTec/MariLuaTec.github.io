@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.mariluatec.trilha",
+    "sha256_cert_fingerprints": ["43:1F:9B:94:7A:DC:41:79:AF:33:35:DC:6C:B9:73:3E:35:2E:00:40:71:5E:E7:67:AB:7C:F9:B2:4D:A0:5F:BD"]
+  }
+}]
